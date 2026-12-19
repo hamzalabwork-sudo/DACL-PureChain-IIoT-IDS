@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">Drift-Aware Continual Learning for Industrial IoT Intrusion Detection</title>
+  <rect width="128" height="128" rx="28" fill="#075B57"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 46v-9q0-8 8-8h9m36 0h9q8 0 8 8v9m0 36v9q0 8-8 8h-9m-36 0h-9q-8 0-8-8v-9" stroke="white" stroke-width="7" />
+    <path d="M25 70h13l12-22 17 36 14-42 12 28h10" stroke="#FEE088" stroke-width="7" />
+  </g>
+</svg>
